@@ -2,7 +2,7 @@ import { defineConfig } from 'vite'
 import react from '@vitejs/plugin-react'
 
 // Relative base keeps the built site working everywhere:
-//  - GitHub Pages project sites (https://thyjeff.github.io/arm64-assembly-visualizer/)
+//  - GitHub Pages project sites (https://thyjeff.github.io/Arm64-assembly-visualizer/)
 //  - The device-served portal (http://<device-ip>:8000/)
 //  - Local dev (http://localhost:3000/)
 export default defineConfig({
